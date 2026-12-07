@@ -1,0 +1,221 @@
+[
+  {
+    "id": "ZHGUNFT-OVERVIEW",
+    "title": "Egor Zhgun Telegram gifts and zhgunft portfolio",
+    "answer": "The public zhgunft channel describes itself as a portfolio of Telegram gifts, stickers and emoji, links @egorzhgun, and explicitly credits Telegram Utya to its author. The reviewed channel includes Plush Pepe, Signet Ring, Hanging Star, Toy Bear, Top Hat, Snow Globe, Bow Tie, Jack-in-the-Box, Heart Locket and Snoop Dogg Low Rider. Credits differ by work: do not attribute every base gift or every skin to Zhgun. This is an artist-channel record, not a complete mint registry, proof of ownership, investment advice or endorsement of EGORverse. Some posts are rejected concepts and some are stickers, not gifts.",
+    "queries": "zhgunft nft gifts collections portfolio artwork narrative lore catalog",
+    "sources": [
+      "https://t.me/zhgunft/41",
+      "https://t.me/zhgunft/49",
+      "https://t.me/zhgunft/53"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-PEPE",
+    "title": "Plush Pepe",
+    "answer": "In the March 18, 2025 channel post, the artist presents Plush Pepe as the gift plus 50 skins. This is a design credit and a count stated in that post, not a current supply or rarity statistic.",
+    "queries": "pepe plush frog gift collectible",
+    "sources": [
+      "https://t.me/zhgunft/41"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-RING",
+    "title": "Signet Ring",
+    "answer": "In the March 18, 2025 post, the artist presents Signet Ring as the gift plus 50 skins. The channel caption does not establish live prices, edition sizes or ownership.",
+    "queries": "signet ring jewelry gift",
+    "sources": [
+      "https://t.me/zhgunft/45"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-STAR",
+    "title": "Hanging Star",
+    "answer": "The March 18, 2025 post explicitly says the base Hanging Star gift was not made by the author, while all the skins shown are his. Credit Zhgun for those skins, not the original base gift.",
+    "queries": "hanging star skins designer creator",
+    "sources": [
+      "https://t.me/zhgunft/49"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-BEAR",
+    "title": "Toy Bear",
+    "answer": "The March 18, 2025 post presents Toy Bear as the gift and skins. It gives no numeric skin count in the caption; do not infer one by counting decorative emoji.",
+    "queries": "toy bear teddy gift",
+    "sources": [
+      "https://t.me/zhgunft/51"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-HAT",
+    "title": "Top Hat",
+    "answer": "The March 18, 2025 post says the author made two Top Hat skins shown in the following post, but did not make the base gift or the other skins. Do not claim the entire collection is his.",
+    "queries": "top hat two skins",
+    "sources": [
+      "https://t.me/zhgunft/53",
+      "https://t.me/zhgunft/54"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-GLOBE",
+    "title": "Snow Globe",
+    "answer": "The March 18, 2025 post credits the author with five Snow Globe skins shown in subsequent posts, explicitly excluding the original gift and the other skins.",
+    "queries": "snow globe five skins",
+    "sources": [
+      "https://t.me/zhgunft/55",
+      "https://t.me/zhgunft/56",
+      "https://t.me/zhgunft/57"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-BOW",
+    "title": "Bow Tie",
+    "answer": "The channel presents Bow Tie skins on May 29, 2025. Earlier posts on March 25, March 28 and April 9 explicitly describe particular Bow Tie concepts that would not be released. Distinguish those rejected concepts from the later skin showcase; their appearance on the channel alone does not establish release or minting.",
+    "queries": "bow tie bowtie rejected unreleased concept skins",
+    "sources": [
+      "https://t.me/zhgunft/74",
+      "https://t.me/zhgunft/62",
+      "https://t.me/zhgunft/71"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-JACK",
+    "title": "Jack-in-the-Box",
+    "answer": "The April 9, 2025 channel caption presents a Jack-in-the-Box skin. It does not claim authorship of the base gift or every skin.",
+    "queries": "jack in the box clown skin",
+    "sources": [
+      "https://t.me/zhgunft/69"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-HEART",
+    "title": "Heart Locket",
+    "answer": "The May 29, 2025 channel caption presents a Heart Locket skin with frog-themed emoji. It does not credit the entire Heart Locket collection or specify an official model name.",
+    "queries": "heart locket skin pendant",
+    "sources": [
+      "https://t.me/zhgunft/73"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-LOWRIDER",
+    "title": "Snoop Dogg Low Rider",
+    "answer": "The July 9, 2025 post presents Snoop Dogg Low Rider as the gift plus seven skins. Preserve that source title. The caption does not enumerate the seven model names or authorize reuse of the artwork in EGORverse.",
+    "queries": "snoop dogg low rider lowrider car vehicle seven skins",
+    "sources": [
+      "https://t.me/zhgunft/78"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-PUDGY",
+    "title": "Pudgy Penguins and Baby Shark collaboration",
+    "answer": "On March 26, 2025, the author described a collaboration with Pudgy Penguins and Baby Shark producing two packs in Sticker Store. The post reported one selling out quickly and the other being available then. This is historical sticker-pack reporting, not current availability or proof that they are Telegram gifts.",
+    "queries": "pudgy penguins baby shark sticker store collaboration",
+    "sources": [
+      "https://t.me/zhgunft/65"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-LAMBO",
+    "title": "Lamborghini and Goodies mascot and stickers",
+    "answer": "The October 24, 2025 channel post describes an official Lamborghini mascot and stickers in a Lamborghini x Goodies project, with @berryonthecake, @tusateam and @pototsky credited as collaborators. Attribute the official description to this post, retain the collaborative credit and do not claim a Lamborghini partnership with EGORverse.",
+    "queries": "lamborghini goodies mascot collaboration stickers",
+    "sources": [
+      "https://t.me/zhgunft/80"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-UTYA",
+    "title": "Utya Telegram update stickers",
+    "answer": "The channel biography identifies its author as the creator of Telegram Utya. A July 27, 2026 post presents Utya stickers and says a new one accompanies each Telegram update. This is the artist describing his process, not independently measured popularity or a claim that every duck animation is his.",
+    "queries": "utya duck telegram updates zhgun",
+    "sources": [
+      "https://t.me/zhgunft/87"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-METEOR",
+    "title": "Utya message effects behind the scenes",
+    "answer": "In a July 27, 2026 retrospective, the artist explains that the May 2024 message-effects update illustration was inspired by a meteor over Portugal and geese caught in the footage. Distinguish the 2026 publication date from the 2024 feature and inspiration. This is a documented creative anecdote, not invented EGORverse lore.",
+    "queries": "meteor geese portugal message effects inspiration",
+    "sources": [
+      "https://t.me/zhgunft/89"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-STARS",
+    "title": "Telegram Stars sketches behind the scenes",
+    "answer": "A July 31, 2026 retrospective shows two concepts for the June 2024 Telegram Stars introduction. The artist says the Scrooge concept was selected and expresses hope of using the Breaking Bad concept on another occasion. The latter is an unused concept in this account, not a released asset.",
+    "queries": "telegram stars scrooge breaking bad sketches currency",
+    "sources": [
+      "https://t.me/zhgunft/91"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-SPOILER",
+    "title": "Telegram spoiler sticker concept",
+    "answer": "The August 7, 2026 post describes an early spider concept for the December 2021 message spoiler effect and says a more straightforward idea was ultimately chosen. This is an early concept, not the final release.",
+    "queries": "spider spoiler effect sketch concept",
+    "sources": [
+      "https://t.me/zhgunft/96"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-STUDIO",
+    "title": "Telegram channel avatars and illustration",
+    "answer": "The channel presents an illustration for Telegram Security Overview on August 5, 2026, and avatars for Telegram Contests and Telegram Public Testing on August 13, 2026. These are illustration and avatar credits, not NFT collection claims.",
+    "queries": "security overview contests public testing avatar illustration",
+    "sources": [
+      "https://t.me/zhgunft/94",
+      "https://t.me/zhgunft/98",
+      "https://t.me/zhgunft/99"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  },
+  {
+    "id": "ZHGUNFT-YODA",
+    "title": "Baby Yoda stickers and Goodies",
+    "answer": "The August 26, 2026 post links the Baby Yoda sticker pack. The following day the artist calls it one of his favorite packs and says he made five additional stickers for @goodies. This records the channel claim and does not establish licensing rights for reuse by EGORverse.",
+    "queries": "baby yoda goodies five stickers",
+    "sources": [
+      "https://t.me/zhgunft/105",
+      "https://t.me/zhgunft/106"
+    ],
+    "kind": "ARTIST_CHANNEL",
+    "reviewed_on": "2026-11-30"
+  }
+]

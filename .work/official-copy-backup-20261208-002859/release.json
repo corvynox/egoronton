@@ -1,0 +1,63 @@
+{
+  "version": "0.4.41-integrated.1",
+  "baseSiteVersion": "0.4.35",
+  "baseGameVersion": "0.4.41",
+  "name": "EGOR World",
+  "deployment": "static",
+  "livingCorner": {
+    "page": "market.html",
+    "art": "Unchanged source images; original head, torso and feet fragments with reconstructed line limbs during choreography",
+    "motion": "Staged approach, reach, lift, carry, lower and release; daily scenes rest at their destination instead of returning to origin; reduced motion preserves position",
+    "status": "Historical result from the 0.4.32 review: 48 Chromium regression checks across mobile 320, mobile 375 reduced motion and desktop 1440; sleep checks used an explicit fixture. These checks have not been rerun as a complete suite on this integrated build. The current asset check verifies 182 hashes. Not deployed."
+  },
+  "walletConnection": false,
+  "evidence": {
+    "source": "Previously reviewed transaction snapshot; not a live feed",
+    "matchedRecords": 9,
+    "comment": "Creator Rewards for $EGOR from topblast.lol",
+    "firstRecordUTC": "2026-05-27T21:32:09Z",
+    "lastRecordUTC": "2026-06-28T00:38:51Z",
+    "amountsPublished": false,
+    "limitations": "No verified fee rate, recipient identity, future payments or artist endorsement."
+  },
+  "roadmap": {
+    "chapters": 5,
+    "notes": "roadmap-notes.html",
+    "timing": "Proposed sequence from team approval, not dated commitments",
+    "topblast": "Current terms and EGOR eligibility not independently verified"
+  },
+  "market": {
+    "page": "market.html",
+    "figuresProvider": "TonAPI only; automatic while visible; no provider fallback",
+    "contractInspection": "Tonviewer link only; not a figures provider",
+    "chart": "Not provided",
+    "freshness": "Browser receipt time shown; provider observation time unknown",
+    "quoteStorage": "No persistent quote cache; requests use no-store",
+    "holderSnapshot": "Removed from page; historical data retained as archive only",
+    "liveCounter": false,
+    "distributionPercentages": "Withheld: snapshot balances exceed reported supply; cause unresolved"
+  },
+  "externalServices": "Swap routes, liquidity, naming and platform terms must be checked on the live third-party service.",
+  "deploymentNote": "This file identifies the packaged code, not proof of a successful production deployment.",
+  "status": "Local integrated site and game review build. Current browser QA is incomplete: the screenshot-free entry run passed width 320, then exceeded the 240-second overall command limit after starting width 375. No fresh full-suite or visual pass is claimed. See QA-INTEGRATED-fa.md and qa/recheck/. Not deployed; not approved for production.",
+  "integratedReview": {
+    "entry": "Independent homepage door after welcome and before idea-workshop; opens /play/",
+    "themeAndMotion": "Shared paper/night theme and motion preferences; reduced-motion support",
+    "qa": "qa/integrated/",
+    "currentRecheck": {
+      "evidenceDirectory": "qa/recheck/",
+      "loopbackHTTP": "GET / returned 200 on 127.0.0.1:18854",
+      "browser": "Partial only: width 320 passed without screenshots; command timed out after starting width 375; width 1440 was not reached",
+      "completeBrowserSuitePassed": false,
+      "freshVisualReviewCompleted": false
+    },
+    "assetCount": 182,
+    "assetManifestVersion": "2159c45bb8c3c959",
+    "realDeviceTested": false,
+    "telegramWebViewTested": false,
+    "liveTelegramConnected": false,
+    "artworkPermissionsVerified": false,
+    "vehicle": "Azure 01: original unofficial prototype; no brand affiliation claimed"
+  },
+  "tradingDesk": {"page": "trading-desk.html", "data": "Synthetic demonstration data only, not live prices or executable quotes", "indexing": "noindex"}
+}

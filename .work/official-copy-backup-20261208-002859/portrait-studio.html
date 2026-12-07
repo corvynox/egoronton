@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101f28">
+<meta name="egor-release" content="0.4.9">
+<meta name="description" content="Create an EGOR profile picture in your browser. Pose the character, add photo and text layers, and export a PNG. Local editing with no photo uploads.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.egorverse.xyz/portrait-studio.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="EGOR World">
+<meta property="og:url" content="https://www.egorverse.xyz/portrait-studio.html">
+<meta property="og:title" content="EGOR Portrait Studio | Make Your Profile Picture">
+<meta property="og:description" content="Pose EGOR, add photo and text layers, and export your profile picture as a PNG. Photos stay in your browser; no uploads.">
+<meta property="og:image" content="https://www.egorverse.xyz/assets/og/egor-world-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EGOR in white lettering on blue, with a relaxed line-drawn character, a lamp and a small plant.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@egorverse">
+<meta name="twitter:title" content="EGOR Portrait Studio | Make Your Profile Picture">
+<meta name="twitter:description" content="Make an EGOR profile picture with poseable artwork, photos and text. Edit locally in your browser and export a PNG.">
+<meta name="twitter:image" content="https://www.egorverse.xyz/assets/og/egor-world-v1.jpg">
+<meta name="twitter:image:alt" content="EGOR in white lettering on blue, with a relaxed line-drawn character, a lamp and a small plant.">
+<title>EGOR Portrait Studio | Make Your Profile Picture</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.egorverse.xyz/portrait-studio.html#webpage",
+  "url": "https://www.egorverse.xyz/portrait-studio.html",
+  "name": "EGOR Portrait Studio | Make Your Profile Picture",
+  "inLanguage": "en-US",
+  "isPartOf": {"@type": "WebSite", "@id": "https://www.egorverse.xyz/#website", "name": "EGOR World", "url": "https://www.egorverse.xyz/"},
+  "description": "An independent browser-local portrait editor with poseable EGOR artwork, photo and text layers, and PNG export. Photos are not uploaded.",
+  "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.egorverse.xyz/assets/og/egor-world-v1.jpg", "width": 1200, "height": 630}
+}
+</script>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="portrait-studio.css">
+<script src="asset-cache.js" defer></script>
+<script src="portrait-studio.js" defer></script>
+<link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="144x144">
+<link rel="apple-touch-icon" href="/assets/icons/egor-180.png" sizes="180x180">
+<link rel="stylesheet" href="themes.css">
+<script src="themes.js"></script>
+<link rel="stylesheet" href="site-directory.css">
+<script defer src="site-directory.js"></script>
+</head>
+<body class="studio-themed">
+<a class="skip" href="#workspace">Skip to canvas</a>
+<header class="app-header"><a class="brand" href="./#portrait"><img src="assets/portrait.webp" width="36" height="36" alt=""><span>EGOR <small>PORTRAIT STUDIO</small></span></a><span class="privacy-pill"><i></i> Local editing · no uploads</span><div class="header-actions"><button id="help-open">Guide <span aria-hidden="true">?</span></button><a href="./#portrait">Back to the world ↗</a></div></header>
+<noscript><div class="fallback"><h1>Make a little character</h1><p>The editor needs JavaScript to work locally in your browser. No photo upload service is used.</p><a href="./#play">Return to the doodle desk</a></div></noscript>
+<div id="boot-message" role="status">Preparing the drawing desk… If this stays here, reload the page or check that JavaScript is enabled.</div>
+<main class="editor" id="editor" hidden>
+<section class="document-bar" aria-label="Document actions"><div><span class="eyebrow">A little blue. Entirely you.</span><h1>Your next little identity</h1></div><div class="document-actions"><button id="new-project">New</button><button id="load-project">Open project</button><button id="save-project">Save project</button><button id="export-open" class="primary">Export PNG <span aria-hidden="true">↗</span></button></div></section>
+<div class="workbench">
+<aside class="panel layers-panel" aria-label="Layers and assets">
+<div class="panel-title"><h2>Your layers</h2><span id="layer-count">1 / 12</span></div>
+<div class="add-buttons"><button id="upload-photo" class="upload-button"><span aria-hidden="true">＋</span> Add your photo</button><button id="add-egor">＋ Poseable EGOR</button><button id="add-text">＋ Text layer</button></div>
+<p class="micro">Photos stay in this tab. PNG, JPEG or WebP · up to 20 MB.</p>
+<div id="layers" class="layer-list" aria-label="Select a layer"></div>
+<div class="layer-actions"><button id="layer-up" title="Bring forward" aria-label="Bring layer forward">↑</button><button id="layer-down" title="Send backward" aria-label="Send layer backward">↓</button><button id="duplicate" title="Duplicate layer" aria-label="Duplicate selected layer">⧉</button><button id="delete-layer" title="Delete layer" aria-label="Delete selected layer">×</button></div>
+<details class="originals"><summary>Original flat poses</summary><p class="micro">Unrigged supplied artwork. Move, scale, rotate or erase it as a single layer.</p><div class="asset-grid"><button data-sticker="guide"><img src="assets/egor-guide.webp" alt=""><span>Hello</span></button><button data-sticker="curious"><img src="assets/egor-curious.webp" alt=""><span>Thinking</span></button><button data-sticker="confident"><img src="assets/egor-confident.webp" alt=""><span>Confident</span></button><button data-sticker="seated"><img src="assets/egor-seated.webp" alt=""><span>Seated</span></button></div></details>
+<div class="little-note"><span aria-hidden="true">✳</span><p>A few lines.<br>A whole new you.</p></div>
+</aside>
+<section class="canvas-panel" aria-label="Drawing workspace">
+<div class="tool-bar" role="group" aria-label="Editing tools"><button data-tool="move" aria-pressed="true" title="Move and transform (V)"><span aria-hidden="true">↖</span> Move</button><button data-tool="pose" aria-pressed="false" title="Pose joints (P)"><span aria-hidden="true">⌘</span> Pose</button><button data-tool="erase" aria-pressed="false" title="Erase selected layer (E)"><span aria-hidden="true">◩</span> Erase</button><button data-tool="restore" aria-pressed="false" title="Restore erased pixels (R)"><span aria-hidden="true">◪</span> Restore</button><div class="history-tools"><button id="undo" aria-label="Undo" title="Undo (Ctrl/⌘ Z)">↶</button><button id="redo" aria-label="Redo" title="Redo (Ctrl/⌘ Shift Z)">↷</button></div></div>
+<div class="stage-viewport" id="viewport"><div class="stage-frame" id="stage-frame"><canvas id="workspace" width="1024" height="1024" tabindex="0" role="img" aria-label="Editable square profile picture" aria-describedby="canvas-help">Use the labeled layer and position controls to compose your profile picture.</canvas></div></div>
+<div class="view-bar"><label><input type="checkbox" id="circle-guide" checked> Profile crop guide</label><label class="zoom-label">View <select id="zoom" aria-label="Canvas zoom"><option value="1">Fit</option><option value="1.5">150%</option><option value="2">200%</option><option value="3">300%</option></select></label></div>
+<p class="canvas-help" id="canvas-help">Drag a layer to move it. Corner handles resize; the top handle rotates. Arrow keys nudge the selected layer.</p>
+<div class="status" id="status" role="status" aria-live="polite">Your blank page has a little company.</div>
+</section>
+<aside class="panel inspector" aria-label="Selected layer controls">
+<div class="panel-title"><h2>Make it yours</h2><span id="selection-kind">RIG</span></div>
+<div id="selection-controls">
+<label class="field">Layer name<input id="layer-name" maxlength="50" type="text"></label>
+<div class="toggle-row"><label><input id="layer-visible" type="checkbox" checked> Visible</label><label><input id="layer-locked" type="checkbox"> Locked</label></div>
+<fieldset id="transform-controls"><legend>Transform</legend><div class="number-grid"><label>X<input id="pos-x" type="number" min="-2048" max="3072" step="1"></label><label>Y<input id="pos-y" type="number" min="-2048" max="3072" step="1"></label></div><label class="range-field">Size <output id="scale-value"></output><input id="scale" type="range" min="5" max="400" value="100"></label><label class="range-field">Rotation <output id="rotation-value"></output><input id="rotation" type="range" min="-180" max="180" value="0"></label><label class="range-field">Opacity <output id="opacity-value"></output><input id="opacity" type="range" min="0" max="100" value="100"></label><div class="button-pair"><button id="flip">Flip ↔</button><button id="center">Center</button></div><div class="button-pair" id="photo-fit" hidden><button id="fit-photo">Fit photo</button><button id="fill-photo">Fill frame</button></div></fieldset>
+<fieldset id="pose-controls"><legend>Character rig <span>2D</span></legend><label class="field">Start with a pose<select id="pose-preset"><option value="hello">Hello there</option><option value="relaxed">Just hanging out</option><option value="celebrate">Hands in the air</option><option value="stride">On my way</option><option value="seated">Take a seat</option><option value="custom" disabled>Custom pose</option></select></label><label class="field">Body part<select id="body-part"></select></label><label class="range-field">Joint angle <output id="joint-value"></output><input id="joint-angle" type="range" min="-180" max="180"></label><label class="range-field">Part length / size <output id="length-value"></output><input id="joint-length" type="range" min="50" max="150"></label><label class="check-field"><input id="part-visible" type="checkbox" checked> Show this part</label><p class="micro">Left / right refer to the canvas before flipping. Drag joint handles in Pose mode, or use these controls. This is a new 2D rig, not a 3D model.</p></fieldset>
+<fieldset id="text-controls" hidden><legend>Your words</legend><label class="field">Text<textarea id="text-content" rows="3" maxlength="100"></textarea></label><div class="number-grid"><label>Font size<input id="text-size" type="number" min="16" max="180"></label><label>Ink<input id="text-color" type="color"></label></div></fieldset>
+<fieldset id="brush-controls" hidden><legend>Layer mask</legend><label class="range-field">Brush size <output id="brush-value">40 px</output><input id="brush-size" type="range" min="4" max="180" value="40"></label><button id="reset-mask">Restore entire layer</button><p class="micro">Erase affects only the selected layer. Restore brings back its original pixels. The mask follows the layer, not individual joints.</p></fieldset>
+</div>
+<p id="empty-selection" class="micro" hidden>Select a layer or add a photo to start.</p>
+<fieldset class="background-controls"><legend>The backdrop</legend><div class="swatches" role="group" aria-label="Background colors"><button data-bg="#03afd5" style="--swatch:#03afd5" aria-label="Blue background" aria-pressed="true"></button><button data-bg="#f4f0df" style="--swatch:#f4f0df" aria-label="Paper background" aria-pressed="false"></button><button data-bg="#f6ee69" style="--swatch:#f6ee69" aria-label="Yellow background" aria-pressed="false"></button><button data-bg="#ffffff" style="--swatch:#fff" aria-label="White background" aria-pressed="false"></button><button data-bg="transparent" class="transparent-swatch" aria-label="Transparent background" aria-pressed="false"></button><label class="custom-color" title="Custom background"><input id="bg-color" type="color" value="#03afd5" aria-label="Custom background color"></label></div></fieldset>
+</aside>
+</div>
+<footer class="editor-footer"><span>Made of lines. Made by you.</span><p>Independent community tool. The rig adapts supplied EGOR artwork; it is not an original artist-authored pose. No artist endorsement or reproduction rights are implied. Use only photos you have permission to edit and share.</p><a href="./#play">Just want to doodle? ↗</a></footer>
+</main>
+<input id="photo-input" type="file" accept="image/png,image/jpeg,image/webp" hidden><input id="project-input" type="file" accept=".json,application/json" hidden>
+<dialog id="export-dialog" aria-labelledby="export-title"><form method="dialog"><button class="dialog-close" aria-label="Close export">×</button></form><span class="eyebrow">Ready for the outside world</span><h2 id="export-title">A little you, to go</h2><canvas id="export-preview" width="320" height="320" role="img" aria-label="Clean export preview"></canvas><div class="export-options"><label class="field">Resolution<select id="export-size"><option value="1024">1024 × 1024</option><option value="2048" selected>2048 × 2048</option><option value="512">512 × 512</option></select></label><label class="field">Shape<select id="export-shape"><option value="square">Square PNG</option><option value="circle">Circle · transparent corners</option></select></label></div><p class="micro">No guides, handles or watermark. PNG keeps transparency. Exporting does not grant rights to the artwork.</p><button id="download-png" class="primary">Download PNG ↗</button><p id="export-status" role="status"></p></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"><form method="dialog"><button class="dialog-close" aria-label="Close guide">×</button></form><span class="eyebrow">The short version</span><h2 id="help-title">Small tools. Big character</h2><ol><li><strong>Build your scene.</strong> Add a photo, a poseable EGOR, original flat artwork or text. The top layer is in front. Use the arrows to reorder.</li><li><strong>Find your angle.</strong> Move, resize, rotate and flip a layer. Pose mode exposes joint handles; the body-part menu offers keyboard-accessible angle, length and visibility controls.</li><li><strong>Make room.</strong> Erase a selected layer to put EGOR behind a shoulder or remove a detail. Restore is non-destructive. Locked layers cannot be edited.</li><li><strong>Take it with you.</strong> Export a square or circular PNG. Save a project to continue later, including your photos, layers, masks and rig settings.</li></ol><p><kbd>V</kbd> Move · <kbd>P</kbd> Pose · <kbd>E</kbd> Erase · <kbd>R</kbd> Restore<br><kbd>Ctrl/⌘ Z</kbd> Undo · <kbd>Ctrl/⌘ Shift Z</kbd> Redo<br>Canvas focused: arrow keys nudge; Shift + arrows moves 10 px. Delete removes a layer. Escape cancels a drag or brush stroke.</p><p class="micro">Touch: drag with one finger. Scroll the page outside the canvas; when zoomed, use the canvas scrollbars. No automatic background removal, generative fill or 3D posing. Up to 12 layers and 40 undo steps. Photos are resized to at most 1536 px on import. Work is held in memory, not autosaved. Save your project before leaving.</p></dialog>
+</body></html>
