@@ -1,0 +1,12 @@
+[
+  "market.html",
+  "index.html",
+  "play/index.html",
+  "bot/index.html",
+  "character.js",
+  "welcome.js",
+  "guaranteed-moon/index.html",
+  "guaranteed-moon/locales/en.json",
+  "guaranteed-moon/locales/fa.json",
+  "guaranteed-moon/locales.js"
+]
