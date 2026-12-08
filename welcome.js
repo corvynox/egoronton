@@ -10,9 +10,9 @@
   const description = document.getElementById('idea-art-desc');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const ideas = {
-    voyage: {number:'01', text:'A little voyage. Every adventure starts somewhere.', art:'a paper boat'},
-    grow: {number:'02', text:'Something growing. A little care, a little patience.', art:'a small plant'},
-    orbit: {number:'03', text:'A tiny universe. There is room for another idea.', art:'a ringed planet'}
+    voyage: {text:'A little voyage. Every adventure starts somewhere.', art:'a paper boat'},
+    grow: {text:'Something growing. A little care, a little patience.', art:'a small plant'},
+    orbit: {text:'A tiny universe. There is room for another idea.', art:'a ringed planet'}
   };
   let visible = false;
   const blocked = () => reduced.matches || document.body.classList.contains('motion-off');
@@ -37,7 +37,6 @@
       buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
       drawings.forEach(item => item.toggleAttribute('hidden', item.dataset.ideaArt !== key));
       status.textContent = idea.text;
-      document.getElementById('idea-number').textContent = `NO. ${idea.number}`;
       description.textContent = `EGOR stands beside a drawing of ${idea.art} on a cobalt-blue worktable.`;
       draw();
     });

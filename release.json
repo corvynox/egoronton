@@ -18,7 +18,7 @@
     "firstRecordUTC": "2026-05-27T21:32:09Z",
     "lastRecordUTC": "2026-06-28T00:38:51Z",
     "amountsPublished": false,
-    "limitations": "No verified fee rate, recipient identity, future payments or artist endorsement."
+    "limitations": "These records do not verify fee rates, recipient identity or future payments."
   },
   "roadmap": {
     "chapters": 5,
@@ -59,5 +59,15 @@
     "artworkPermissionsVerified": false,
     "vehicle": "Azure 01: original unofficial prototype; no brand affiliation claimed"
   },
-  "tradingDesk": {"page": "trading-desk.html", "data": "Synthetic demonstration data only, not live prices or executable quotes", "indexing": "noindex"}
+  "tradingDesk": {
+    "page": "trading-desk.html",
+    "data": "Synthetic demonstration data only, not live prices or executable quotes",
+    "indexing": "noindex"
+  },
+  "projectIdentity": {
+    "label": "Official EGOR / EGORverse project",
+    "copyUpdated": "2026-12-08",
+    "basis": "Project-owner confirmation",
+    "scope": "Website project identity; no new third-party certification claims"
+  }
 }

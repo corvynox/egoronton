@@ -224,7 +224,7 @@
     c.fillStyle = accent; c.font = '25px "DM Sans", sans-serif'; c.fillText(selected.dataset.title.toUpperCase(), 80, 760);
     c.strokeStyle = accent; c.beginPath(); c.moveTo(78, 835); c.lineTo(1520, 835); c.stroke();
     c.fillStyle = soft; c.font = '17px "DM Sans", Arial, sans-serif';
-    c.fillText('Independent community composition · supplied sticker artwork · not an official endorsement', 80, 890);
+    c.fillText('EGORverse / Official project · Community composition · Original sticker artwork', 80, 890);
     c.font = '14px "DM Sans", Arial, sans-serif';
     c.fillText('Resistance Dog listing: tlgrm.eu/stickers/ResistanceDog · file authorship / sharing rights unverified', 80, 924);
     return target;
