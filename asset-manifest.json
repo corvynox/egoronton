@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2159c45bb8c3c959",
+  "version": "09d44ef1019aec3e",
   "assets": {
     "assets/arm.webp": "a0d3beb8ee1f4366ec1440146f608a3b2dd2d32e4aa0551c1a98e1689794d942",
     "assets/body.webp": "2d95672070d4cb90301dffe05b99bca59f4392229ac649c22503d5777cc069fb",
@@ -207,6 +207,15 @@
     "assets/gift-cabinet/spoiler.jpg": "3a9ed857fa0c82ef777e6b537b64485a9ac02bd6d54113ba96e1eb08fce7e41a",
     "assets/gift-cabinet/stars.jpg": "cef9859ec69058b0deff1c0405efa849f33d72ef5d19f9eeed26292b84e29117",
     "assets/gift-cabinet/toy-bear.jpg": "5247645f5724ddf3441a64e690b9f2c84787e675eb5c79c295bce738b2fe45bd",
-    "assets/gift-cabinet/toy-bear.mp4": "49eec966b9303012458441b081d59e03a43111d01c50cc1e324867abfc96599e"
+    "assets/gift-cabinet/toy-bear.mp4": "49eec966b9303012458441b081d59e03a43111d01c50cc1e324867abfc96599e",
+    "assets/telegram-ui/UI04.json": "3f0ea35f00aaab91cbe9336b9f9f15fe626bfd331d047b4cdd02aec0a405122c",
+    "assets/telegram-ui/UI08.json": "c055165a29ae4c8fb1d1004a170d2cc08709c77fcad65cea2f101df7fc318d27",
+    "assets/telegram-ui/UI14.json": "ee05f82f2a063c2af6d9b45c283403a5acb3c071e5185736abf452ac98775c3f",
+    "assets/telegram-ui/UI23.json": "2ead7d0b6875e0440e88c042eab556dd149194ddc666e9e42d10d6b98119eb4d",
+    "assets/telegram-ui/UI24.json": "b0b7786800e0a8a47a0241e3b364a06fd08ed8aaef2dd42df6af41dfc4d80a30",
+    "assets/telegram-ui/UI25.json": "5994e6c0501f66d7b95c9e992c774ef329fd2d2595f38ecc9d549726734efff7",
+    "assets/telegram-ui/UI41.json": "d011a13cdd4f49e7a47893db39dc96f2ee4b43ae8a1532122a50cbf3f01abf23",
+    "assets/telegram-ui/UI45.json": "2248760134dc77e5b6ae25777aef8bd7a280038275a2ae9705fa4719458d37ef",
+    "assets/telegram-ui/egor-head-source.webp": "9c370d39d7e360f5f8a4395b66239740a3fecac9c1d6bf24482ea23d0c071fd3"
   }
 }

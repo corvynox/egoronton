@@ -1,1 +1,0 @@
-Game work paused at user request on 2026-11-24 for live bot AI and buy-alert fixes. New rides, movement, combat, trails and sky lifts are implemented but not released. Browser navigation failed before visual verification. Resume with node --test play/tests/*.test.mjs, scene smoke tests, browser playthrough, mobile layout and README updates. No deployment performed.
